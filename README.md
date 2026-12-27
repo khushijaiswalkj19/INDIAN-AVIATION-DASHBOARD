@@ -35,6 +35,9 @@ An interactive two-page Microsoft Excel dashboard analyzing Indian aviation perf
 - **Growth Trend:** Passenger growth showed positive momentum in 2024 (+7.50%) and 2025 (+4.59%), with 2026 reflecting partial-year/updated data (-20.93% YoY as of Oct 2026).
 - **Top Route:** Bengaluru–Thiruvananthapuram dominates passenger volume among the selected city pairs, accounting for 54% of the displayed route traffic.
 
+## Data Source & Availability
+The complete raw dataset is embedded directly inside `Indian_Aviation_Dashboard.xlsx` (used as the source for all PivotTables and PivotCharts), so no separate raw CSV/Excel data file is uploaded to this repository.
+
 ## How to Use
 1. Download `Indian_Aviation_Dashboard.xlsx` from this repository.
 2. Open it in Microsoft Excel.
