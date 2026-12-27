@@ -36,7 +36,7 @@ An interactive two-page Microsoft Excel dashboard analyzing Indian aviation perf
 - **Top Route:** Bengaluru–Thiruvananthapuram dominates passenger volume among the selected city pairs, accounting for 54% of the displayed route traffic.
 
 ## Data Source & Availability
-The dataset used in this project was sourced directly from the Directorate General of Civil Aviation (DGCA) India website/portal. The complete raw data is embedded inside `![INDIAN-AVIATION-DASHBOARD](INDIAN AVIATION DASHBOARD.xlsx)` (serving as the source for all PivotTables and PivotCharts), so no separate raw CSV/Excel data file is uploaded to this repository.
+The dataset used in this project was sourced directly from the Directorate General of Civil Aviation (DGCA) India website/portal. The complete raw data is embedded inside `[INDIAN-AVIATION-DASHBOARD](INDIAN%20AVIATION%20DASHBOARD.xlsx)` (serving as the source for all PivotTables and PivotCharts), so no separate raw CSV/Excel data file is uploaded to this repository.
 
 ## How to Use
 1. Download `Indian_Aviation_Dashboard.xlsx` from this repository.
