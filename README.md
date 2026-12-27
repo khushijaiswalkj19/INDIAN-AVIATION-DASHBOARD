@@ -5,7 +5,7 @@ An interactive two-page Microsoft Excel dashboard analyzing Indian aviation perf
 ## 📊 Dashboard Previews
 
 ### 1. Aviation Pulse (Airline Performance)
-![INDIAN-AVIATION-DASHBOARD](images/Screenshot 2026-12-27 175334.png)
+![INDIAN-AVIATION-DASHBOARD](images/Screenshot%202026-12-27%20175334.png)
 
 ### 2. Route Intelligence (City-Pair Analysis)
 ![Route Intelligence Dashboard](images/route_intelligence.png)
