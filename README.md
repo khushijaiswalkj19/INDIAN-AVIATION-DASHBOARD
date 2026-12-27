@@ -8,6 +8,6 @@ An interactive two-page Microsoft Excel dashboard analyzing Indian aviation perf
 ![INDIAN-AVIATION-DASHBOARD](images/Screenshot%202026-12-27%20175334.png)
 
 ### 2. Route Intelligence (City-Pair Analysis)
-![Route Intelligence Dashboard](images/route_intelligence.png)
+![INDIAN-AVIATION-DASHBOARD](images/Screenshot%202026-12-27%20175438.png)
 
 ---
