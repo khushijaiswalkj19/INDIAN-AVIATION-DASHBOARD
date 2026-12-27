@@ -1,1 +1,13 @@
 # INDIAN-AVIATION-DASHBOARD
+
+An interactive two-page Microsoft Excel dashboard analyzing Indian aviation performance, passenger traffic trends, airline load factors, and city-pair route demand from 2023 to 2026.
+
+## 📊 Dashboard Previews
+
+### 1. Aviation Pulse (Airline Performance)
+![Aviation Pulse Dashboard](images/Screenshot 2026-12-27 175334.png)
+
+### 2. Route Intelligence (City-Pair Analysis)
+![Route Intelligence Dashboard](images/route_intelligence.png)
+
+---
